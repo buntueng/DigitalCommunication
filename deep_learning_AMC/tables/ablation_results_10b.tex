@@ -1,0 +1,15 @@
+\begin{table*}[!t]
+\centering
+\caption{Ablation study of the proposed gated fusion network on RadioML2016.10b.}
+\label{tab:ablation_results}
+\begin{tabular}{lcccc}
+\toprule
+Variant & Raw-IQ branch & Signal-structure branch & Fusion method & Accuracy (\%) \\
+\midrule
+A1 & Yes & No & None & 62.96 \\
+A2 & No & Yes & None & 58.51 \\
+A3 & Yes & Yes & Concatenation & 61.78 \\
+A4 & Yes & Yes & Learnable gated fusion & 63.48 \\
+\bottomrule
+\end{tabular}
+\end{table*}

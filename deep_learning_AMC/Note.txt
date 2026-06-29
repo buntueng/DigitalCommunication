@@ -1,0 +1,7 @@
+# download dataset in zip then run this command
+
+python 01_data_preparation.py --dataset both --zip ./a.zip ./b.zip
+
+
+python3 03_train_proposed.py --data ./data/radioml_10a.npz --models Proposed_IQ Proposed_AP Proposed_Concat Proposed
+python3 03_train_proposed.py --data ./data/radioml_10b.npz --models Proposed_IQ Proposed_AP Proposed_Concat Proposed

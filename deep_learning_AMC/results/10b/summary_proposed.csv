@@ -1,0 +1,5 @@
+model,ablation,params,flops_M,overall_acc,high_snr_acc,inference_ms,train_time_s,epochs_run,best_epoch,alpha_IQ,alpha_AP
+Proposed_IQ,A1,114058,2.89,0.6296,0.9088,0.2182,574.5,98,86,,
+Proposed_AP,A2,48778,3.13,0.5851,0.85,0.2864,401.7,91,79,,
+Proposed_Concat,A3,194442,6.08,0.6178,0.8917,0.5054,404.3,52,40,,
+Proposed,A4,178572,6.05,0.6348,0.9145,0.5664,633.5,80,68,0.658,0.342

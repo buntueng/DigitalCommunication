@@ -1,0 +1,16 @@
+\begin{table*}[!t]
+\centering
+\caption{Performance and complexity comparison on RadioML2016.10b.}
+\label{tab:main_results_10b}
+\begin{tabular}{lccccc}
+\toprule
+Model & Params & FLOPs (M) & Overall acc.\,(\%) & High-SNR acc.\,(\%) & Inference (ms) \\
+\midrule
+CLDNN & 425.7K & 132.5 & 64.33 & 92.83 & 0.398 \\
+GRU2 & 151.1K & 0.0 & 63.93 & 92.56 & 0.264 \\
+MCLDNN & 406.1K & 35.7 & 64.11 & 92.55 & 0.805 \\
+\midrule
+\textbf{Proposed} & 178.6K & 6.0 & 63.48 & 91.45 & 0.566 \\
+\bottomrule
+\end{tabular}
+\end{table*}
