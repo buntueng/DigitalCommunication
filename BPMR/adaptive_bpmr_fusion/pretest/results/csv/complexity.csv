@@ -1,0 +1,7 @@
+method,parameters,seconds_per_1M,n_features
+LSVM,15,0.07065999996848404,14
+Logistic fusion,15,0.1547248000279069,14
+MLP modifier,385,0.24930669995956123,14
+MLP modifier (context),673,0.3336154001299292,32
+Reliability gate (v4),1035,0.18845399981364608,14
+Proposed CRR gate,1498,0.174992699874565,32

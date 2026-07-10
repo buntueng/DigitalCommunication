@@ -1,0 +1,96 @@
+{
+  "seed": 42,
+  "n_tracks": 4,
+  "n_bits_train": 180000,
+  "n_bits_test": 350000,
+  "pw_x_nm": 19.4,
+  "pw_z_nm": 24.8,
+  "areal_density_tb_in2": 3.0,
+  "track_pitch_nm": 18.0,
+  "bit_period_nm": 18.0,
+  "head_offsets_frac_track_pitch": [
+    0.0,
+    -0.05,
+    0.05,
+    0.0
+  ],
+  "channel_half_span_x": 1,
+  "channel_half_span_z": 1,
+  "training_snrs_db": [
+    5,
+    7,
+    9,
+    12,
+    15,
+    20
+  ],
+  "test_snrs_db": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12,
+    14,
+    16,
+    18
+  ],
+  "tmr_levels_pct": [
+    0,
+    5,
+    10,
+    15
+  ],
+  "media_jitter_levels_pct": [
+    0,
+    5
+  ],
+  "context_radius": 1,
+  "gate_hidden": 24,
+  "epochs": 40,
+  "batch_size": 2048,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "seeds": [
+    42,
+    123,
+    456,
+    789,
+    2026
+  ],
+  "version": "5.0",
+  "n_bits_detector_fit": 120000,
+  "unseen_snrs_db": [
+    6.5,
+    8.5,
+    11,
+    13,
+    17
+  ],
+  "unseen_tmrs_pct": [
+    2.5,
+    7.5,
+    12.5,
+    15.0
+  ],
+  "detector_temporal_radius": 1,
+  "detector_logistic_C": 10.0,
+  "training_tmrs_pct": [
+    0,
+    5,
+    10
+  ],
+  "iti_temporal_radius": 1,
+  "isi_temporal_radius": 2,
+  "gate_input_mode": "reliability_disagreement_context",
+  "training_jitters_pct": [
+    0,
+    5
+  ],
+  "gate_context_radius": 1,
+  "resid_scale": 4.0,
+  "resid_l1": 0.0,
+  "val_frac": 0.1,
+  "early_stop_patience": 6
+}
